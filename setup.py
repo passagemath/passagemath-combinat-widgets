@@ -36,7 +36,7 @@ class SageTest(TestCommand):
             sys.exit(1)
 
 # The name of the project
-name = 'sage-combinat-widgets'
+name = 'passagemath-combinat-widgets'
 pyname = 'sage_combinat_widgets' # basis for JS extension
 
 js_path = pjoin(HERE, 'js')
@@ -78,7 +78,7 @@ cmdclass['test'] = SageTest
 setup_args = dict(
     name            = name,
     version         = readfile("VERSION"),
-    description     = 'Jupyter widgets for SAGE Combinat',
+    description     = 'Jupyter widgets for passagemath-combinat',
     long_description = readfile("README.rst"),
     cmdclass        = cmdclass,
     packages        = find_packages(),
